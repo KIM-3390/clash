@@ -1,31 +1,73 @@
 proxies:
 - cipher: aes-256-gcm
-  country: 🇮🇷IR
-  delay: 2128
-  name: 🇧🇷BR - udptoos.com
+  name: 🇬🇧GB - udptoos.com
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.45
+  server: 82.153.62.145
   type: ss
-- cipher: aes-256-gcm
-  country: 🇮🇷 IR
-  delay: 2129
-  name: '🇧🇷BR - udptoos.com #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.9
-  type: ss
+- name: 🇰🇷KR - udptoos.com
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: 🇫🇷FR - udptoos.com
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: '🇫🇷FR - udptoos.com #2'
+  port: 36699
+  server: 163.172.117.163
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: '🇫🇷FR - udptoos.com #3'
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  country: 🇬🇧GB
-  delay: 2301
-  h2-opts: {}
-  http-opts: {}
-  name: 🇬🇧GB - udptoos.com
-  network: tcp
-  port: 1270
-  server: 82.153.62.44
-  skip-cert-verify: true
+  name: 🇧🇷BR - udptoos.com
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇹🇭TH - udptoos.com
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '🇹🇭TH - udptoos.com #2'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.30
+  type: socks5
+  username: route164JIa2CBPxfy
+- name: '🇹🇭TH - udptoos.com #3'
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.126
+  type: socks5
+  username: route164JIa2CBPxfy
